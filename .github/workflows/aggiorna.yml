@@ -17,3 +17,4 @@ jobs:
           DBX_SECRET: ${{ secrets.DBX_SECRET }}
           DBX_REFRESH: ${{ secrets.DBX_REFRESH }}
           RENTRY_URL: ${{ secrets.RENTRY_URL }}
+          DBX_SRC_PATH: ${{ secrets.DBX_SRC_PATH }}
